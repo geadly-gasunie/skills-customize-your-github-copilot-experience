@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "testing-fastapi",
+      "title": "Testing a FastAPI Application",
+      "description": "Write automated tests for successful requests, validation errors, and missing resources.",
+      "path": "assignments/testing-fastapi",
+      "dueDate": "2026-12-08",
+      "attachments": [
+        {
+          "name": "Test Starter Code",
+          "file": "test_app.py",
+          "type": "python"
+        },
+        {
+          "name": "Sample API",
+          "file": "app.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
